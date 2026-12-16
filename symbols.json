@@ -129,6 +129,10 @@
             "code": "CLP",
             "description": "Chilean Peso"
         },
+        "CNH": {
+            "code": "CNH",
+            "description": "Chinese Yuan (Offshore)"
+        },
         "CNY": {
             "code": "CNY",
             "description": "Chinese Yuan"
@@ -397,6 +401,10 @@
             "code": "MRO",
             "description": "Mauritanian Ouguiya"
         },
+        "MRU": {
+            "code": "MRU",
+            "description": "Mauritanian Ouguiya"
+        },
         "MUR": {
             "code": "MUR",
             "description": "Mauritian Rupee"
@@ -549,6 +557,14 @@
             "code": "STD",
             "description": "São Tomé and Príncipe Dobra"
         },
+        "STN": {
+            "code": "STN",
+            "description": "São Tomé and Príncipe Dobra"
+        },
+        "SVC": {
+            "code": "SVC",
+            "description": "Salvadoran Colón"
+        },
         "SYP": {
             "code": "SYP",
             "description": "Syrian Pound"
@@ -657,9 +673,17 @@
             "code": "XOF",
             "description": "CFA Franc BCEAO"
         },
+        "XPD": {
+            "code": "XPD",
+            "description": "Palladium Ounce"
+        },
         "XPF": {
             "code": "XPF",
             "description": "CFP Franc"
+        },
+        "XPT": {
+            "code": "XPT",
+            "description": "Platinum Ounce"
         },
         "YER": {
             "code": "YER",
